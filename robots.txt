@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://odevrehberi.com/sitemap.xml
